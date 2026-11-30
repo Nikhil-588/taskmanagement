@@ -1,0 +1,23 @@
+{
+  "posts": [
+    {
+      "title": "ifibni",
+      "body": "kgn ngfi",
+      "Posts": 595,
+      "follow": 959,
+      "image": "",
+      "follower": 638,
+      "id": 1
+    },
+    {
+      "title": "9564684",
+      "body": "uidfnbvf",
+      "Posts": 655,
+      "follow": 5615,
+      "image": "",
+      "follower": 655,
+      "id": 2
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
